@@ -1,23 +1,51 @@
 # Holberton School Shell Projects
 
-A collection of Bash scripts written while learning the Linux command line at Holberton School. The repository covers moving around the file system, controlling who can access files, connecting commands together, and working with variables.
+A collection of Bash scripts written while learning the Linux command line at Holberton School.
 
-## What I Learned
+---
+
+## Table of Contents
+
+1. [Introduction and Context](#introduction-and-context)
+2. [Project Index](#project-index)
+3. [Repository Structure](#repository-structure)
+4. [Files](#files)
+5. [How to Use This Repository](#how-to-use-this-repository)
+6. [Author](#author)
+
+---
+
+## Introduction and Context
+
+The shell is how developers move around a system, manage files and automate tasks. The repository covers navigating the file system, controlling who can access files, connecting commands together, and working with variables.
 
 Through these projects, I learned how to work from the terminal, manage files and permissions, redirect and filter text, and use variables and expansions in Bash.
 
 ---
 
-## Projects
+## Project Index
 
-| Folder | Topic | Scripts |
-|--------|-------|---------|
-| [`basics`](./basics/README.md) | Navigating and managing files and directories | 18 |
-| [`permissions`](./permissions/README.md) | Users, groups, ownership and permissions | 17 |
-| [`io_redirections_and_filters`](./io_redirections_and_filters/README.md) | Redirections, pipes and text filters | 23 |
-| [`init_files_variables_and_expansions`](./init_files_variables_and_expansions/README.md) | Aliases, variables and shell expansions | 15 |
+| Project | Summary | Skills practiced |
+| --- | --- | --- |
+| [`basics`](./basics/README.md) | 18 scripts for navigating and managing files and directories | Paths, listing, copying, links |
+| [`permissions`](./permissions/README.md) | 17 scripts for users, groups and ownership | `chmod`, `chown`, `chgrp` |
+| [`io_redirections_and_filters`](./io_redirections_and_filters/README.md) | 23 scripts for redirections, pipes and text filters | Pipes, `grep`, `sort`, `tr` |
+| [`init_files_variables_and_expansions`](./init_files_variables_and_expansions/README.md) | 15 scripts for aliases, variables and expansions | `alias`, `export`, `PATH` |
 
-Each folder has its own README describing what every script does.
+Each project folder has its own README with details and a file index.
+
+---
+
+## Repository Structure
+
+```text
+holbertonschool-shell/
+├── README.md                             # You are here
+├── basics/                               # Navigation and files
+├── permissions/                          # Users and permissions
+├── io_redirections_and_filters/          # Pipes and filters
+└── init_files_variables_and_expansions/  # Variables and expansions
+```
 
 ---
 
